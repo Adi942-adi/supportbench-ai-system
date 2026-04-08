@@ -1,0 +1,103 @@
+[
+  {
+    "model": "rule-based",
+    "agent_status": "ready",
+    "split": "test",
+    "dataset_version": "9581c57b0a7d",
+    "ticket_count": 9,
+    "easy": 1.0,
+    "medium": 1.0,
+    "hard": 0.817,
+    "overall": 0.939,
+    "average_invalid_action_rate": 0.0,
+    "average_sla_breach_rate": 0.156,
+    "timestamp": "2026-04-08T23:16:34"
+  },
+  {
+    "model": "rule-based",
+    "agent_status": "ready",
+    "split": "test",
+    "dataset_version": "9581c57b0a7d",
+    "ticket_count": 9,
+    "easy": 1.0,
+    "medium": 1.0,
+    "hard": 0.817,
+    "overall": 0.939,
+    "average_invalid_action_rate": 0.0,
+    "average_sla_breach_rate": 0.156,
+    "timestamp": "2026-04-08T23:19:40"
+  },
+  {
+    "model": "rule-based",
+    "agent_status": "ready",
+    "split": "test",
+    "dataset_version": "9581c57b0a7d",
+    "ticket_count": 9,
+    "easy": 1.0,
+    "medium": 1.0,
+    "hard": 0.817,
+    "overall": 0.939,
+    "average_invalid_action_rate": 0.0,
+    "average_sla_breach_rate": 0.156,
+    "timestamp": "2026-04-08T23:34:24"
+  },
+  {
+    "model": "rule-based",
+    "agent_status": "ready",
+    "split": "test",
+    "dataset_version": "9581c57b0a7d",
+    "ticket_count": 9,
+    "easy": 1.0,
+    "medium": 0.778,
+    "hard": 0.817,
+    "overall": 0.865,
+    "average_invalid_action_rate": 0.0,
+    "average_sla_breach_rate": 0.156,
+    "timestamp": "2026-04-08T23:15:36"
+  },
+  {
+    "model": "rule-based",
+    "agent_status": "ready",
+    "easy": 1.0,
+    "medium": 0.875,
+    "hard": 0.6,
+    "overall": 0.825,
+    "timestamp": "2026-04-08T22:54:52"
+  },
+  {
+    "model": "rule-based",
+    "agent_status": "ready",
+    "easy": 1.0,
+    "medium": 0.875,
+    "hard": 0.6,
+    "overall": 0.825,
+    "timestamp": "2026-04-08T22:59:58"
+  },
+  {
+    "model": "rule-based",
+    "agent_status": "ready",
+    "easy": 0.889,
+    "medium": 0.778,
+    "hard": 0.711,
+    "overall": 0.793,
+    "timestamp": "2026-04-08T23:18:24"
+  },
+  {
+    "model": "rule-based",
+    "agent_status": "ready",
+    "easy": 0.889,
+    "medium": 0.778,
+    "hard": 0.711,
+    "overall": 0.793,
+    "timestamp": "2026-04-08T23:18:26"
+  },
+  {
+    "model": "rule-based",
+    "agent_status": "ready",
+    "easy": 0.889,
+    "medium": 0.778,
+    "hard": 0.711,
+    "overall": 0.793,
+    "timestamp": "2026-04-08T23:18:36"
+  }
+]

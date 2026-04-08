@@ -1,0 +1,11 @@
+﻿name: SupportBench
+version: 1.0
+description: Benchmark environment for customer support AI workflows.
+
+tasks:
+  - id: easy
+    objective: Classify straightforward tickets correctly.
+  - id: medium
+    objective: Route and prioritize mixed-intent tickets.
+  - id: hard
+    objective: Complete the full support workflow on ambiguous tickets.
